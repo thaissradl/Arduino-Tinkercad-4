@@ -1,7 +1,7 @@
 # Projeto Arduino - Tinkercad
 
 💡 **Descrição:**
-Exercício desenvolvido no **Tinkercad** com **Arduino**
+Exercício desenvolvido no **Tinkercad** com **Arduino**. Este projeto faz dois LEDs piscarem alternadamente com Arduino, usando o LED interno e um LED conectado ao pino 12.
 Projeto realizado durante o **2º semestre da faculdade (2023/2)**, como parte das aulas práticas.
 Ficou um tempo guardado até eu finalmente decidir postar este e outros exercícios feitos com Arduino. 🚀
 
